@@ -81,7 +81,7 @@
             <li class="youtube"><a href="TU_ENLACE_YOUTUBE" target="_blank"><i class="fab fa-youtube"></i> YouTube</a></li>
             <li class="spotify"><a href="TU_ENLACE_SPOTIFY" target="_blank"><i class="fab fa-spotify"></i> Spotify</a></li>
             <li class="soundcloud"><a href="TU_ENLACE_SOUNDCLOUD" target="_blank"><i class="fab fa-soundcloud"></i> SoundCloud</a></li>
-            <li class="facebook"><a href="TU_ENLACE_FACEBOOK" target="_blank"><i class="fab fa-facebook"></i> Facebook</a></li>
+            <li class="facebook"><a href="[TU_ENLACE_FACEBOOK](https://www.facebook.com/share/16tYKkWDqX/)" target="_blank"><i class="fab fa-facebook"></i> Facebook</a></li>
         </ul>
     </div>
 
