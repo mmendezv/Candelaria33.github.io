@@ -1,14 +1,14 @@
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mis Redes Sociales</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         body {
             font-family: Arial, sans-serif;
-            background-color: #f0f2f5;
+            background-image: url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -18,12 +18,17 @@
         }
         .container {
             text-align: center;
-            background-color: #fff;
+            background-color: rgba(255, 255, 255, 0.9);
             padding: 40px;
             border-radius: 12px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
             max-width: 500px;
             width: 90%;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
         }
         h1 {
             color: #1a1a1a;
@@ -39,7 +44,6 @@
         .social-links a {
             text-decoration: none;
             color: #fff;
-            background-color: #007bff;
             padding: 15px 25px;
             border-radius: 8px;
             display: flex;
@@ -50,14 +54,11 @@
             transition: background-color 0.3s ease;
         }
         .social-links a:hover {
-            background-color: #0056b3;
+            filter: brightness(1.2);
         }
-        /* Estilo para los iconos */
         .social-links a i {
             margin-right: 10px;
         }
-
-        /* Colores específicos para redes sociales populares (opcional) */
         .instagram a { background-color: #E1306C; }
         .x-twitter a { background-color: #1a1a1a; }
         .linkedin a { background-color: #0A66C2; }
@@ -66,7 +67,6 @@
         .spotify a { background-color: #1DB954; }
         .soundcloud a { background-color: #FF5500; }
         .facebook a { background-color: #1877F2; }
-
     </style>
 </head>
 <body>
