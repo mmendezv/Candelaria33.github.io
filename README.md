@@ -72,7 +72,7 @@
 <body>
 
     <div class="container">
-        <h1>¡Conéctate conmigo!</h1>
+        <h1>¡Conéctate con Templo Crisitano Candelaria!</h1>
         <ul class="social-links">
             <li class="facebook"><a href="https://www.facebook.com/share/16tYKkWDqX/" target="_blank"><i class="fab fa-facebook"></i> Facebook</a></li>		
             <li class="instagram"><a href="https://www.instagram.com/tccandelariaoficial?igsh=MWMzazZjYno4bW9rZw==" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
